@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: 'HelveticaNowDisplay-Medium', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'HelveticaNowDisplayW01-Rg', 'Helvetica Neue', Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0c0c0c;
+  color: #ffffff;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #0c0c0c;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+}
+
+#root {
+  background-color: #0c0c0c;
+}
+
+.font-kanit {
+  font-family: 'Kanit', var(--font-body), sans-serif;
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #ffffff 0%, #d9b8b4 55%, #8f6c69 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor-blink {
+  animation: blink 1s step-end infinite;
+}
